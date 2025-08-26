@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Packages
+/composer.lock
+/vendor/
+/node_modules/
+/tools/
+
+# WordPress
+wp-config.php
